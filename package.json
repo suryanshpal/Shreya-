@@ -1,0 +1,11 @@
+{
+  "name": "shreya",
+  "version": "1.0.0",
+  "description": "A secret love page",
+  "scripts": {
+    "build": "echo 'Static site build complete'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
